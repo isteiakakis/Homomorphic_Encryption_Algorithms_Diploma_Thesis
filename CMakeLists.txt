@@ -25,5 +25,5 @@ target_link_libraries(${TARGET_NAME} SEAL::seal)
 
 # Specify compile options
 #target_compile_options(${TARGET_NAME} PRIVATE -std=c++23 -ggdb)
-target_compile_options(${TARGET_NAME} PRIVATE -std=c++23 )
+target_compile_options(${TARGET_NAME} PRIVATE -std=c++23)
 #target_compile_options(${TARGET_NAME} PRIVATE -std=c++23 -ggdb -pedantic-errors -Wall -Weffc++ -Wextra -Wconversion -Wsign-conversion)
