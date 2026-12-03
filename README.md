@@ -1,1 +1,1 @@
-# Homomorphic-Encryption-Algorithms-Diploma-Thesis
+Thesis title: Implementation of Homomorphic Encryption Techniques
